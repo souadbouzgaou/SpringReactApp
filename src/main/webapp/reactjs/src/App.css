@@ -1,0 +1,24 @@
+/* ======== Thème global ======== */
+body {
+  background-color: #272B30; /* fond noir global */
+  margin: 0;
+}
+
+/* ======== Navbar et Footer gris foncé ======== */
+.navbar-dark.bg-dark,
+.navbar.fixed-bottom,
+.bienvenue-block {
+  background-color: #343A40 !important; /* gris foncé */
+}
+
+
+/* Rendre le texte du placeholder gris clair sur fond noir */
+.light-placeholder::placeholder {
+  color: #bfbfbf !important;  /* gris clair */
+  opacity: 1; /* pour forcer la visibilité */
+}
+
+
+
+
+
